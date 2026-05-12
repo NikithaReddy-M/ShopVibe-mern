@@ -1,0 +1,18 @@
+.page { max-width: 800px; margin: 0 auto; padding: 2rem; }
+.title { font-size: 1.8rem; margin-bottom: 1.5rem; }
+.empty { text-align: center; padding: 4rem; color: var(--text2); font-size: 1.1rem; }
+.empty div { font-size: 3rem; margin-bottom: 1rem; }
+.orderCard { margin-bottom: 1rem; }
+.orderHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.orderId { font-weight: 700; font-size: 0.95rem; font-family: var(--font-head); }
+.orderDate { font-size: 0.8rem; color: var(--text2); margin-top: 0.25rem; }
+.status {
+  font-size: 0.78rem; font-weight: 600;
+  padding: 0.25rem 0.75rem; border-radius: 999px;
+  border: 1px solid; background: transparent;
+}
+.items { border-top: 1px solid var(--border); padding-top: 0.75rem; margin-bottom: 0.75rem; }
+.item { display: flex; justify-content: space-between; font-size: 0.9rem; padding: 0.3rem 0; color: var(--text2); }
+.orderFooter { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); padding-top: 0.75rem; }
+.address { font-size: 0.85rem; color: var(--text3); }
+.total { font-weight: 700; color: var(--accent); }

@@ -1,0 +1,56 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--accent); }
+
+.imgWrap {
+  height: 200px; display: flex;
+  align-items: center; justify-content: center;
+  position: relative;
+}
+.emoji { font-size: 4rem; }
+
+.badge { position: absolute; top: 0.75rem; left: 0.75rem; }
+
+.wishBtn {
+  position: absolute; top: 0.75rem; right: 0.75rem;
+  width: 32px; height: 32px;
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: 50%; font-size: 0.9rem; display: flex;
+  align-items: center; justify-content: center; transition: all 0.2s;
+}
+.wishBtn:hover, .wishBtn.liked {
+  background: rgba(247,106,106,0.2); border-color: var(--danger);
+}
+
+.info { padding: 1rem; }
+
+.cat {
+  font-size: 0.72rem; color: var(--text3);
+  text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;
+}
+
+.name {
+  font-size: 1rem; font-weight: 600;
+  margin-bottom: 0.5rem; font-family: var(--font-head);
+}
+
+.rating { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.75rem; }
+.stars { color: var(--accent2); font-size: 0.8rem; }
+.ratingCount { font-size: 0.78rem; color: var(--text3); }
+
+.footer { display: flex; align-items: center; justify-content: space-between; }
+
+.price { font-size: 1.2rem; font-weight: 700; color: var(--accent); }
+.ogPrice { font-size: 0.85rem; color: var(--text3); text-decoration: line-through; margin-left: 0.4rem; }
+
+.addBtn {
+  background: var(--surface3); border: 1px solid var(--border);
+  color: var(--text); padding: 0.4rem 0.9rem; border-radius: 8px;
+  font-size: 0.8rem; font-weight: 500; transition: all 0.2s;
+}
+.addBtn:hover { background: var(--accent); border-color: var(--accent); }
